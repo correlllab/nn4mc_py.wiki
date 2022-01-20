@@ -1,6 +1,6 @@
 ## nn4mc Limitations:
 
-- Models need to be Keras `Sequential()` models. We're currently working on parsing for Keras Functional API models.
+- Models need to be Keras `Sequential()` models. We're currently working on parsing for Keras Functional API models and also ONNX models.
 - Activations ought to be performed at the layer, not as a separate layer:
 
 instead of:
