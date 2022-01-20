@@ -16,4 +16,16 @@ do:
 model.add(Conv1D(...., activation = 'relu'))
 ```
 
-- 
+### Currently Supported Layers Are:
+
+- Dense
+- Conv1D
+- Conv2D
+- MaxPooling1D
+- MaxPooling2D
+- GRU
+
+### Actively being developed:
+
+- simpleRNN
+- LSTM 
