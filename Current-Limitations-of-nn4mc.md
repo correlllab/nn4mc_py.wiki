@@ -25,7 +25,7 @@ model.add(Conv1D(...., activation = 'relu'))
 - MaxPooling2D
 - GRU
 
-## Actively being developed:
+# Actively being developed:
 
 - Keras Functional API Parser
 - ONNX Parser
